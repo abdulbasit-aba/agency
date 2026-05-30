@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class=" fixed-top navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bolder" href="hero">
+                <h1>Bootstrap</h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <div class="flex-grow-1">
+
+                </div>
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    </li>
+                    <li class="nav-item p-3">
+                        <a class="nav-link" href="services">SERVICES</a>
+                    </li>
+                    <li class="nav-item p-3">
+                        <a class="nav-link" href="portfolio">PORTFOLIO</a>
+                    </li>
+                    <li class="nav-item p-3">
+                        <a class="nav-link" href="about">ABOUT</a>
+                    </li>
+                    <li class="nav-item p-3">
+                        <a class="nav-link" href="team">TEAM</a>
+                    </li>
+                    <li class="nav-item p-3">
+                        <a class="nav-link" href="contact">CONTACT</a>
+                    </li>
+                    <li class="nav-item d-flex justify-content-center align-items-center">
+                        <a class="nav-link" href="#">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </a>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- hero section -->
+    <div class="fw-bolder p-5 my-5 d-flex justify-content-center align-items-center flex-column text-light " id="hero">
+        <span class="fs-3 fw-bold">Welcome To Our Studio!</span>
+        <h1>IT's Nice To Meet You</h1>
+        <div class="btn btn-warning  text-light px-4 py-3 fs-4 fw-bold btn-link text-decoration-none">TELL ME MORE</div>
+    </div>
+
+    <!-- services section -->
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3"></div>
+            <div class="col-md-6 d-flex justify-content-center align-items-center fw-bold flex-column">
+                <h1>SERVICES</h1>
+                <span class="fst-italic fw-semibold text-secondary ">Lorem ipsum dolor sit amet consectetur.<span>
+            </div>
+            <div class="col-md-3"></div>
+        </div>
+        <div class="row">
+            <div class="col-md-4 d-flex justify-content-center align-items-center flex-column p-3">
+                <div><i
+                        class="fa-solid fa-cart-shopping bg-warning ic d-flex justify-content-center align-items-center fs-1 fw-bolder text-light rounded-circle"></i>
+                </div>
+                <h1>E-Commerce</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore
+                    harum ex magni, dicta impedit.</p>
+            </div>
+            <div class="col-md-4 d-flex justify-content-center align-items-center flex-column p-3">
+                <div><i
+                        class="fa-solid fa-laptop bg-warning ic d-flex justify-content-center align-items-center fs-1 text-light rounded-circle"></i>
+                </div>
+                <h1>Responsive Design</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore
+                    harum ex magni, dicta impedit.</p>
+            </div>
+            <div class="col-md-4 d-flex justify-content-center align-items-center flex-column p-3">
+                <div><i
+                        class="fa-solid fa-lock bg-warning ic d-flex justify-content-center align-items-center fs-1 text-light rounded-circle"></i>
+                </div>
+                <h1>Web Security</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima maxime quam architecto quo inventore
+                    harum ex magni, dicta impedit.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- portfolio section -->
+    <div id="portfolio">
+        <div class="container p-5 my-5">
+            <div class="row">
+                <div class="col-md-3"></div>
+                <div class="col-md-6 d-flex justify-content-center align-items-center flex-column">
+                    <h1>PORTFOLIO</h1>
+                    <p class="fst-italic fw-semibold text-secondary ">lorem ipsum dolor sit amet consectetur.</p>
+                </div>
+                <div class="col-md-3"></div>
+            </div>
+        </div>
+
+        <div id="portfolio-2">
+            <div class="cotainer">
+                <div class="row">
+                    <div class="col-md-4">
+                        <img src="https://images.pexels.com/photos/4578684/pexels-photo-4578684.png" alt=""
+                            class="img-fluid">
+                        <div class="d-flex justify-content-center align-items-center flex-column bg-light">
+                            <h1>Threads</h1>
+                            <span class="fst-italic fw-semibold text-secondary ">Illustration</span>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://images.pexels.com/photos/4578684/pexels-photo-4578684.png" alt=""
+                            class="img-fluid">
+                        <div class="d-flex justify-content-center align-items-center flex-column bg-light">
+                            <h1>Threads</h1>
+                            <span class="fst-italic fw-semibold text-secondary ">Illustration</span>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://images.pexels.com/photos/4578684/pexels-photo-4578684.png" alt=""
+                            class="img-fluid">
+                        <div class="d-flex justify-content-center align-items-center flex-column bg-light">
+                            <h1>Threads</h1>
+                            <span class="fst-italic fw-semibold text-secondary ">Illustration</span>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-4">
+                            <img src="https://images.pexels.com/photos/4578684/pexels-photo-4578684.png" alt=""
+                                class="img-fluid">
+                            <div class="d-flex justify-content-center align-items-center flex-column bg-light">
+                                <h1>Threads</h1>
+                                <span class="fst-italic fw-semibold text-secondary ">Illustration</span>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <img src="https://images.pexels.com/photos/4578684/pexels-photo-4578684.png" alt=""
+                                class="img-fluid">
+                            <div class="d-flex justify-content-center align-items-center flex-column bg-light">
+                                <h1>Threads</h1>
+                                <span class="fst-italic fw-semibold text-secondary ">Illustration</span>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <img src="https://images.pexels.com/photos/4578684/pexels-photo-4578684.png" alt=""
+                                class="img-fluid">
+                            <div class="d-flex justify-content-center align-items-center flex-column bg-light">
+                                <h1>Threads</h1>
+                                <span class="fst-italic fw-semibold text-secondary ">Illustration</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- about section  -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3"></div>
+                <div class="col-md-6 d-flex justify-content-center align-items-center flex-column p-5">
+                    <h1 class="fw-bold">ABOUT</h1>
+                    <P class="fst-italic fw-semibold text-secondary">Lorem ipsum dolor sit amet consectetur.</P>
+                </div>
+                <div class="col-md-3"></div>
+            </div>
+        </div>
+
+        <div id="circle">
+            <div class="container">
+                <!-- first circle -->
+                <div class="row">
+                    <div class="col-md-5 d-flex justify-content-center align-items-end flex-column">
+                        <h1>2009-2011</h1>
+                        <h1>Our Humble Beginnings</h1>
+                        <p class="text-end">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum
+                            eius sapiente, totam reiciendis temporibus qui dolore quibusdam, recusandae sit vero unde,
+                            sed, incidunt et ea quo dolore laudantium consectetur!</p>
+                    </div>
+                    <div class="col-md-2 d-flex justify-content-start align-items-center flex-column">
+                        <img class="rounded-circle border border-5 d-flex justify-content-center align-items-center"
+                            src="https://images.pexels.com/photos/9887118/pexels-photo-9887118.png" alt=""
+                            class="img-fluid">
+                    </div>
+                    <div class="col-md-5"></div>
+                </div>
+            </div>
+
+            <!-- second circle -->
+            <div class="row p-5 m-5">
+                <div class="col-md-5"></div>
+                <div class="col-md-2 d-flex justify-content-center align-items-center flex-column">
+                    <img class="rounded-circle border border-5 d-flex justify-content-center align-items-center flex-column"
+                        src="https://images.pexels.com/photos/269057/pexels-photo-269057.jpeg" alt="" class="img-fluid">
+                </div>
+                <div class="col-md-5 d-flex align-items-start justify-content-start flex-column">
+                    <h1>March 2011</h1>
+                    <h1>An Agency is Born</h1>
+                    <p class="text-start">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum
+                        eius sapiente, totam reiciendis temporibus qui quibusdam, recusandae sit vero unde, sed,
+                        incidunt et ea quo dolore laudantium consectetur!</p>
+                </div>
+            </div>
+
+            <!-- third circle -->
+            <div class="row p-5 m-5">
+                <div class="col-md-5 d-flex justify-content-center align-items-end flex-column">
+                    <h1>December 2015</h1>
+                    <h1>Transition to Full Service</h1>
+                    <p class="text-end">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum
+                        eius sapiente, totam reiciendis temporibus qui quibusdam, recusandae sit vero unde, sed,
+                        incidunt et ea quo dolore laudantium consectetur!</p>
+                </div>
+                <div class="col-md-2">
+                    <img class="rounded-circle border border-5 d-flex justify-content-center align-items-center"
+                        src="https://images.pexels.com/photos/30052971/pexels-photo-30052971.jpeg" alt=""
+                        class="img-fluid">
+                </div>
+                <div class="col-md-5"></div>
+            </div>
+
+            <!-- fourth circle -->
+            <div class="row">
+                <div class="col-md-5"></div>
+                <div class="col-md-2 d-flex justify-content-center align-items-center">
+                    <img class="rounded-circle d-flex flex-column justify-content-center align-items-center border border-5"
+                        src="https://images.pexels.com/photos/29267933/pexels-photo-29267933.jpeg" alt=""
+                        class="img-fluid">
+                </div>
+                <div class="col-md-5 d-flex justify-content-center align-items-start flex-column">
+                    <h1>July 2020</h1>
+                    <h1>Phase Two Expansion</h1>
+                    <p class="text-start">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum
+                        eius sapiente, totam reiciendis temporibus qui quibusdam, recusandae sit vero unde, sed,
+                        incidunt et ea quo dolore laudantium consectetur!</p>
+                </div>
+            </div>
+
+            <!-- fift circle -->
+            <div class="row p-5 m-5 d-flex flex-column justify-content-center align-items-center">
+                <div class="col-md-5"></div>
+                <div class="col-md-2">
+                    <div class="div-circle bg-warning d-flex justify-content-center align-items-center flex-column">
+                        <span>Be part</span>
+                        <span>of your</span>
+                        <span>story</span>
+                    </div>
+                </div>
+                <div class="col-md-5"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- team section -->
+    <div id="team">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-10 d-flex justify-content-center align-items-center flex-column ">
+                    <h1>OUR AMAZING TEAM</h1>
+                    <p class="fst-italic fw-semibold text-secondary ">Lorem ipsum dolor sit amet consectetur.</p>
+                </div>
+                <div class="col-md-1"></div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4 d-flex justify-content-center align-items-center flex-column">
+                <img class="rounded-circle border border-5"
+                    src="https://images.pexels.com/photos/12732176/pexels-photo-12732176.jpeg" alt="" class="img-fluid">
+                <h1>AKSHYA ANAND</h1>
+                <span>Lead Designer</span>
+                <div>
+                    <i class="fa-brands fa-square-twitter fs-4"></i>
+                    <i class="fa-brands fa-facebook fs-4"></i>
+                    <i class="fa-brands fa-square-linkedin fs-4"></i>
+                </div>
+            </div>
+            <div class="col-md-4 d-flex justify-content-center align-items-center flex-column">
+                <img class="rounded-circle border border-5"
+                    src="https://images.pexels.com/photos/1727016/pexels-photo-1727016.jpeg" alt="" class="img-fluid">
+                <h1>Diana Petersen</h1>
+                <span>Lead Marketer</span>
+                <div>
+                    <i class="fa-brands fa-square-twitter fs-4"></i>
+                    <i class="fa-brands fa-facebook fs-4"></i>
+                    <i class="fa-brands fa-square-linkedin fs-4"></i>
+                </div>
+            </div>
+            <div class="col-md-4 d-flex justify-content-center align-items-center flex-column">
+                <img class="rounded-circle border border-5"
+                    src="https://images.pexels.com/photos/3779668/pexels-photo-3779668.jpeg" alt="" class="img-fluid">
+                <h1>Larry Parker</h1>
+                <span>Lead Developer</span>
+                <div>
+                    <i class="fa-brands fa-square-twitter fs-4"></i>
+                    <i class="fa-brands fa-facebook fs-4"></i>
+                    <i class="fa-brands fa-square-linkedin fs-4"></i>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-1"></div>
+            <div class="col-md-10">
+                <span class="text-center d-flex justify-content-center align-items-center flex-column p-5">Lorem ipsum
+                    dolor sit amet, consectetur adipisicing elit. Aut eaque, laboriosam veritatis, quos non quis ad
+                    perspiciatis, totam corporis ea, alias ut unde.</span>
+            </div>
+            <div class="col-md-1"></div>
+        </div>
+    </div>
+
+    <!-- icos section -->
+    <div id="icon">
+        <div class="container py-5 my-5">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="fs-1 fw-semibold d-flex justify-content-center align-items-center">
+                        <i class="fa-brands fa-microsoft"></i>
+                        <span>Microsoft</span>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <span class="fs-1 fw-semibold d-flex justify-content-center align-items-center ">Google</span>
+                </div>
+                <div class="col-md-3">
+                    <SPAN class="fs-1 fw-bolder d-flex justify-content-center align-items-center ">Facebook</SPAN>
+                </div>
+                <div class="col-md-3 d-flex justify-content-center align-items-start">
+                    <img class="h-70 w-80" src="./image.png" alt="" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- contact section -->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-10 d-flex flex-column justify-content-center align-items-center">
+                    <h1 class="text-light">Contact us</h1>
+                    <span class="fst-italic fw-semibold text-secondary text-light">Lorem ipsum dolor sit amet consectetur.</span>
+                </div>
+                <div class="col-md-1"></div>
+            </div>
+
+            <div class="row p-5">
+                <div class="col-md-6 flex-column d-flex justify-content-center align-items-center">
+                    <input class="form-control my-4" placeholder="Your name*" type="name">
+                    <input class="form-control my-4" placeholder="Your email*" type="email">
+                    <input class="form-control my-4" placeholder="Your nmuber*" type=" phone number">
+                </div>
+                <div class="col-md-6 d-flex justify-content-center align-items-center">
+                    <textarea class="w-100 h-100 form-control" placeholder="Your messags*"></textarea>
+                </div>
+            </div>
+        </div>
+        <div id="btn-1">
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-10">
+                    <div class="d-flex justify-content-center align-items-center ">
+        <div class="btn btn-warning btn-link text-light text-decoration-none px-5 mx-5 d-flex justify-content-center align-items-center flex-column fw-bold">SEND MESSAGE</div>
+        </div>
+                </div>
+                <div class="col-md-1"></div>
+            </div>
+        </div>
+    </div>
+
+   <div class="container p-5">
+    <div class="row">
+        <div class="col-md-4 d-flex jcc align-items-center flex-column">
+            <footer>
+            <span>copyright yor website 2026</span>
+            </footer>
+        </div>
+        <div class="col-md-4  d-flex jcc align-items-center flex-column">
+            <div>
+                    <i class="fa-brands fa-square-twitter fs-4"></i>
+                    <i class="fa-brands fa-facebook fs-4"></i>
+                    <i class="fa-brands fa-square-linkedin fs-4"></i>
+                </div>
+        </div>
+        <div class="col-md-4  d-flex jcc align-items-center flex-column">
+            <div class="row ">
+                <div class="col-md-6 d-flex">
+            <div class="btn-link text-dark text-decoration-none d-flex">
+                <span>privacy</span>
+            <span>policy</span>
+            </div>
+                </div>
+                <div class="col-md-6">
+                    <span class="btn-link text-dark text-decoration-none">terms of use</span>
+                </div>
+            </div>
+        </div>
+    </div>
+   </div>
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#hero{
+    height: 40rem;
+background-image: url("https://images.pexels.com/photos/19769697/pexels-photo-19769697.jpeg");
+background-size: cover;
+background-position: center;
+}
+
+#hero h1{
+    font-size: 5rem !important;
+}
+
+.ic{
+    width: 7rem;
+    height: 7rem;
+}
+
+#portfolio{
+   background-color: aliceblue;
+}
+
+#circle img{
+    width: 9rem;
+    height: 9rem;
+}
+
+#team{
+    background-color: rgba(212, 236, 236, 0.151);
+}
+
+#team img{
+    height: 15rem;
+    width: 15rem;
+}
+
+.div-circle{
+    height: 10rem;
+    width: 10rem;
+    border-radius: 50%;
+}
+
+#icon{
+color: rgba(128, 128, 128, 0.37);
+
+}
+
+#icon img{
+    height: 5rem;
+    width: 5rem;
+    color: rgba(128, 128, 128, 0.37);
+}
+
+#btn-1 .btn{
+    height: 3rem;
+    width: 15rem;
+}
+
+#contact{
+    height: 100vh;
+    background-image: url("https://images.pexels.com/photos/9494936/pexels-photo-9494936.jpeg");
+    background-position: center;
+    background-size:cover ;
+}
